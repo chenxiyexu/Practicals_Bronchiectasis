@@ -1,0 +1,1005 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   contentScriptType="text/ecmascript"
+   width="2306.7712"
+   zoomAndPan="magnify"
+   contentStyleType="text/css"
+   viewBox="-1122.8242 -454 2306.7712 1246.6381"
+   height="1246.6381"
+   preserveAspectRatio="xMidYMid"
+   version="1.1"
+   id="svg90"
+   sodipodi:docname="Male_negative.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs90" />
+  <sodipodi:namedview
+     id="namedview90"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="0.40749597"
+     inkscape:cx="1152.1586"
+     inkscape:cy="806.14294"
+     inkscape:window-width="1854"
+     inkscape:window-height="1011"
+     inkscape:window-x="66"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg90" />
+  <rect
+     style="fill:#ffffff"
+     id="rect90"
+     width="2306.7712"
+     height="1246.6381"
+     x="-1122.8242"
+     y="-454" />
+  <g
+     id="edges"
+     transform="translate(63.804359,61.350342)">
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Comamonas_F_589250 id_Ruminococcus_B"
+       d="M 303.06119,612.71997 A 174.60923,174.60923 0 0 1 190.95125,483.82086"
+       stroke="#23a293"
+       stroke-width="0.20924"
+       stroke-opacity="1"
+       id="path1" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Acinetobacter id_Rothia"
+       d="M 639.70459,-26.092817 A 227.61054,227.61054 0 0 1 410.896,26.731262"
+       stroke="#319f23"
+       stroke-width="0.2558"
+       stroke-opacity="1"
+       id="path2" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Bacteroides_H_857956 id_Peredibacter"
+       d="M 650.02051,362.89285 A 205.25752,205.25752 0 0 1 648.4596,570.74829"
+       stroke="#997927"
+       stroke-width="0.24616"
+       stroke-opacity="1"
+       id="path3" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Bacteroides_H_857956 id_Sphingobium_A_485959"
+       d="M 660.04486,339.19797 A 226.19816,226.19816 0 0 1 874.6023,430.3678"
+       stroke="#61523b"
+       stroke-width="0.24152"
+       stroke-opacity="1"
+       id="path4" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Bacteroides_H_857956 id_Rhizobiaceae"
+       d="M 615.83813,351.91501 A 457.61676,457.61676 0 0 1 120.06792,226.02011"
+       stroke="#61523b"
+       stroke-width="0.2162"
+       stroke-opacity="1"
+       id="path5" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Bacteroides_H_857956 id_Micrococcaceae"
+       d="M 614.45862,346.44904 A 228.97338,228.97338 0 0 1 403.43722,239.73369"
+       stroke="#4c8737"
+       stroke-width="0.2036"
+       stroke-opacity="1"
+       id="path6" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Bacteroides_H_857956 id_Pseudomonas_E_647464"
+       d="M 622.0871,326.26309 A 184.33065,184.33065 0 0 1 596.15924,145.52724"
+       stroke="#61523b"
+       stroke-width="0.2122"
+       stroke-opacity="1"
+       id="path7" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Bacteroides_H_857956 id_Stutzerimonas_648792"
+       d="M 648.37201,323.27011 A 291.13031,291.13031 0 0 1 925.89355,182.15396"
+       stroke="#61523b"
+       stroke-width="0.21604"
+       stroke-opacity="1"
+       id="path8" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Fusobacterium_C id_Sphingomonas_L_486704"
+       d="m -856.34509,392.2095 a 158.7549,158.7549 0 0 1 -130.43683,77.33826"
+       stroke="#a27293"
+       stroke-width="0.22236"
+       stroke-opacity="1"
+       id="path9" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Fusobacterium_C id_Snodgrassella"
+       d="m -827.52173,357.70853 a 269.08159,269.08159 0 0 1 284.53028,-12.2865"
+       stroke="#a27293"
+       stroke-width="0.19272"
+       stroke-opacity="1"
+       id="path10" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Peredibacter id_Ruminococcus_B"
+       d="M 613.70093,597.43286 A 388.29189,388.29189 0 0 1 202.22327,478.9538"
+       stroke="#5ac97f"
+       stroke-width="0.21976"
+       stroke-opacity="1"
+       id="path11" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Campylobacter_A_477346 id_Faecalibacterium"
+       d="m -692.73871,-106.90115 a 125.95077,125.95077 0 0 1 77.68268,80.415245"
+       stroke="#00d2cf"
+       stroke-width="0.23564"
+       stroke-opacity="1"
+       id="path12" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Leptotrichia_A_993758 id_Limosilactobacillus"
+       d="M -796.1734,194.06065 A 175.98104,175.98104 0 0 1 -944.63904,106.24711"
+       stroke="#ff7595"
+       stroke-width="0.2158"
+       stroke-opacity="1"
+       id="path13" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Leptotrichia_A_993758 id_Snodgrassella"
+       d="m -750.01355,192.71892 a 249.2251,249.2251 0 0 1 217.82037,143.56852"
+       stroke="#a27293"
+       stroke-width="0.18996"
+       stroke-opacity="1"
+       id="path14" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Alloprevotella id_Faecalibaculum"
+       d="m -499.9863,-275.8042 a 101.3769,101.3769 0 0 1 48.65476,65.74336"
+       stroke="#be543d"
+       stroke-width="0.18244"
+       stroke-opacity="1"
+       id="path15" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Cetobacterium_A id_Comamonas_F_589250"
+       d="M 431.20853,456.02441 A 177.78878,177.78878 0 0 1 345.741,608.36456"
+       stroke="#a27293"
+       stroke-width="0.24692"
+       stroke-opacity="1"
+       id="path16" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Cetobacterium_A id_Peredibacter"
+       d="M 452.70581,434.39816 A 215.69493,215.69493 0 0 1 628.04633,568.02673"
+       stroke="#da9a7f"
+       stroke-width="0.24188"
+       stroke-opacity="1"
+       id="path17" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Cetobacterium_A id_Sphingobium_A_485959"
+       d="m 449.01489,420.39401 a 381.53334,381.53334 0 0 1 419.78998,15.36136"
+       stroke="#a27293"
+       stroke-width="0.25544"
+       stroke-opacity="1"
+       id="path18" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Cetobacterium_A id_Rhizobiaceae"
+       d="M 406.56494,433.05527 A 328.87959,328.87959 0 0 1 113.19555,230.05107"
+       stroke="#a27293"
+       stroke-width="0.2382"
+       stroke-opacity="1"
+       id="path19" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Cetobacterium_A id_Micrococcaceae"
+       d="M 413.85944,416.14148 A 180.56359,180.56359 0 0 1 383.06103,240.79312"
+       stroke="#8da88f"
+       stroke-width="0.22516"
+       stroke-opacity="1"
+       id="path20" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Cetobacterium_A id_Pseudomonas_E_647464"
+       d="M 427.694,409.97586 A 296.00648,296.00648 0 0 1 585.13635,134.59875"
+       stroke="#a27293"
+       stroke-width="0.22312"
+       stroke-opacity="1"
+       id="path21" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Rhizobiaceae id_Rothia"
+       d="M 113.6608,186.95949 A 284.86574,284.86574 0 0 1 366.24222,18.151209"
+       stroke="#319f23"
+       stroke-width="0.18888"
+       stroke-opacity="1"
+       id="path22" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Rhizobiaceae id_Weissella"
+       d="M 99.696236,230.86089 A 202.43159,202.43159 0 0 1 -50.29998,369.78885"
+       stroke="#a26c29"
+       stroke-width="0.24144"
+       stroke-opacity="1"
+       id="path23" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Rhizobiaceae id_Ruminococcus_B"
+       d="m 123.32082,222.63225 a 221.42651,221.42651 0 0 1 70.71424,216.09367"
+       stroke="#23a293"
+       stroke-width="0.21044"
+       stroke-opacity="1"
+       id="path24" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Burkholderiaceae_A_595421 id_Rothia"
+       d="M 413.32901,-144.20151 A 152.85804,152.85804 0 0 1 403.09952,-0.069407"
+       stroke="#319f23"
+       stroke-width="0.22128"
+       stroke-opacity="1"
+       id="path25" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Burkholderiaceae_A_595421 id_Nanosynbacter"
+       d="m 389.34787,-183.605 a 126.28055,126.28055 0 0 1 -4.98755,-112.09944"
+       stroke="#a2665b"
+       stroke-width="0.23128"
+       stroke-opacity="1"
+       id="path26" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Brevundimonas id_Rothia"
+       d="M 172.12282,-59.770657 A 208.10795,208.10795 0 0 1 374.58737,0.698127"
+       stroke="#319f23"
+       stroke-width="0.22084"
+       stroke-opacity="1"
+       id="path27" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Anaeroglobus_38550 id_Weissella"
+       d="m -271.99902,245.37944 a 212.86414,212.86414 0 0 1 188.577099,107.4496"
+       stroke="#b98b95"
+       stroke-width="0.23896"
+       stroke-opacity="1"
+       id="path28" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Anaeroglobus_38550 id_Snodgrassella"
+       d="M -306.72342,266.93909 A 211.45103,211.45103 0 0 1 -500.5217,360.80987"
+       stroke="#5d8893"
+       stroke-width="0.16988"
+       stroke-opacity="1"
+       id="path29" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Pseudomonas_E_647464 id_Rothia"
+       d="M 583.06427,127.62134 A 201.03068,201.03068 0 0 1 400.98898,38.404018"
+       stroke="#319f23"
+       stroke-width="0.2088"
+       stroke-opacity="1"
+       id="path30" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Leptotrichia_A_993641 id_VBCG01"
+       d="m -250.86929,-347.46625 a 102.29544,102.29544 0 0 1 40.80871,-72.17776"
+       stroke="#a27293"
+       stroke-width="0.16656"
+       stroke-opacity="1"
+       id="path31" />
+    <path
+       stroke-linecap="round"
+       fill="none"
+       class="id_Akkermansia id_Oribacterium"
+       d="m -317.45581,-29.725517 a 102.90918,102.90918 0 0 1 48.44385,-68.216553"
+       stroke="#00a3c2"
+       stroke-width="0.17432"
+       stroke-opacity="1"
+       id="path32" />
+  </g>
+  <g
+     id="nodes"
+     transform="translate(63.804359,61.350342)">
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="325.26917"
+       class="id_Comamonas_F_589250"
+       cy="619.04877"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle32" />
+    <circle
+       fill-opacity="1"
+       fill="#00daff"
+       r="22.592154"
+       cx="187.76273"
+       class="id_Ruminococcus_B"
+       cy="460.94989"
+       stroke="#006d7f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle33" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="655.4646"
+       class="id_Acinetobacter"
+       cy="-42.970917"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle34" />
+    <circle
+       fill-opacity="1"
+       fill="#1cd51f"
+       r="22.592154"
+       cx="389.33218"
+       class="id_Rothia"
+       cy="18.469955"
+       stroke="#0e6a0f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle35" />
+    <circle
+       fill-opacity="1"
+       fill="#7d3a4f"
+       r="22.592154"
+       cx="637.37103"
+       class="id_Bacteroides_H_857956"
+       cy="343.57346"
+       stroke="#3e1d27"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle36" />
+    <circle
+       fill-opacity="1"
+       fill="#b5b900"
+       r="22.592154"
+       cx="635.52142"
+       class="id_Peredibacter"
+       cy="589.87555"
+       stroke="#5a5c00"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle37" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="887.1908"
+       class="id_Sphingobium_A_485959"
+       cy="449.72696"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle38" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="105.1237"
+       class="id_Rhizobiaceae"
+       cy="208.41562"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle39" />
+    <circle
+       fill-opacity="1"
+       fill="#1cd51f"
+       r="22.592154"
+       cx="392.17346"
+       class="id_Micrococcaceae"
+       cy="219.57494"
+       stroke="#0e6a0f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle40" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="605.96033"
+       class="id_Pseudomonas_E_647464"
+       cy="124.61824"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle41" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="948.78052"
+       class="id_Stutzerimonas_648792"
+       cy="185.22571"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle42" />
+    <circle
+       fill-opacity="1"
+       fill="#ff7bff"
+       r="22.592154"
+       cx="-845.99225"
+       class="id_Fusobacterium_C"
+       cy="371.56812"
+       stroke="#7f3d7f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle43" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="-1009.8595"
+       class="id_Sphingomonas_L_486704"
+       cy="468.72787"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle44" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="-523.39496"
+       class="id_Snodgrassella"
+       cy="357.63782"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle45" />
+    <circle
+       fill-opacity="1"
+       fill="#00caa0"
+       r="22.592154"
+       cx="-715.10736"
+       class="id_Campylobacter_A_477346"
+       cy="-112.63615"
+       stroke="#006550"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle46" />
+    <circle
+       fill-opacity="1"
+       fill="#00daff"
+       r="22.592154"
+       cx="-610.09747"
+       class="id_Faecalibacterium"
+       cy="-3.9324093"
+       stroke="#006d7f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle47" />
+    <circle
+       fill-opacity="1"
+       fill="#ff7bff"
+       r="22.592154"
+       cx="-773.10333"
+       class="id_Leptotrichia_A_993758"
+       cy="193.05145"
+       stroke="#7f3d7f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle48" />
+    <circle
+       fill-opacity="1"
+       fill="#ff6f2b"
+       r="22.592154"
+       cx="-954.86646"
+       class="id_Limosilactobacillus"
+       cy="85.543297"
+       stroke="#7f3715"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle49" />
+    <circle
+       fill-opacity="1"
+       fill="#7d3a4f"
+       r="22.592154"
+       cx="-521.21655"
+       class="id_Alloprevotella"
+       cy="-284.88849"
+       stroke="#3e1d27"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle50" />
+    <circle
+       fill-opacity="1"
+       fill="#ff6f2b"
+       r="22.592154"
+       cx="-448.84805"
+       class="id_Faecalibaculum"
+       cy="-187.10262"
+       stroke="#7f3715"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle51" />
+    <circle
+       fill-opacity="1"
+       fill="#ff7bff"
+       r="22.592154"
+       cx="429.65698"
+       class="id_Cetobacterium_A"
+       cy="432.98444"
+       stroke="#7f3d7f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle52" />
+    <circle
+       fill-opacity="1"
+       fill="#ff6f2b"
+       r="22.592154"
+       cx="-73.094696"
+       class="id_Weissella"
+       cy="373.48325"
+       stroke="#7f3715"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle53" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="402.31805"
+       class="id_Burkholderiaceae_A_595421"
+       cy="-164.49945"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle54" />
+    <circle
+       fill-opacity="1"
+       fill="#ff638e"
+       r="22.592154"
+       cx="395.58252"
+       class="id_Nanosynbacter"
+       cy="-315.88635"
+       stroke="#7f3147"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle55" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="150.04681"
+       class="id_Brevundimonas"
+       cy="-52.995865"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle56" />
+    <circle
+       fill-opacity="1"
+       fill="#74a7ff"
+       r="22.592154"
+       cx="-295.03247"
+       class="id_Anaeroglobus_38550"
+       cy="247.02502"
+       stroke="#3a537f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle57" />
+    <circle
+       fill-opacity="1"
+       fill="#ff7bff"
+       r="22.592154"
+       cx="-250.5043"
+       class="id_Leptotrichia_A_993641"
+       cy="-324.37698"
+       stroke="#7f3d7f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle58" />
+    <circle
+       fill-opacity="1"
+       fill="#466a28"
+       r="22.592154"
+       cx="-190.08791"
+       class="id_VBCG01"
+       cy="-431.23453"
+       stroke="#233514"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle59" />
+    <circle
+       fill-opacity="1"
+       fill="#006c85"
+       r="22.592154"
+       cx="-319.44934"
+       class="id_Akkermansia"
+       cy="-6.719574"
+       stroke="#003642"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle60" />
+    <circle
+       fill-opacity="1"
+       fill="#00daff"
+       r="22.592154"
+       cx="-247.94777"
+       class="id_Oribacterium"
+       cy="-107.40501"
+       stroke="#006d7f"
+       stroke-opacity="1"
+       stroke-width="1"
+       id="circle61" />
+  </g>
+  <g
+     id="node-labels"
+     transform="translate(63.804359,61.350342)">
+    <text
+       font-size="18px"
+       x="325.26917"
+       y="626.21466"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Comamonas_F_589250"
+       font-weight="bold"
+       id="text61">Comamonas_F_589250</text>
+    <text
+       font-size="18px"
+       x="187.76273"
+       y="468.11581"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Ruminococcus_B"
+       font-weight="bold"
+       id="text62">Ruminococcus_B</text>
+    <text
+       font-size="18px"
+       x="655.4646"
+       y="-35.805"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Acinetobacter"
+       font-weight="bold"
+       id="text63">Acinetobacter</text>
+    <text
+       font-size="18px"
+       x="389.33218"
+       y="25.635872"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Rothia"
+       font-weight="bold"
+       id="text64">Rothia</text>
+    <text
+       font-size="18px"
+       x="637.37103"
+       y="350.73938"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Bacteroides_H_857956"
+       font-weight="bold"
+       id="text65">Bacteroides_H_857956</text>
+    <text
+       font-size="18px"
+       x="635.52142"
+       y="597.04144"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Peredibacter"
+       font-weight="bold"
+       id="text66">Peredibacter</text>
+    <text
+       font-size="18px"
+       x="887.1908"
+       y="456.89288"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Sphingobium_A_485959"
+       font-weight="bold"
+       id="text67">Sphingobium_A_485959</text>
+    <text
+       font-size="18px"
+       x="105.1237"
+       y="215.58154"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Rhizobiaceae"
+       font-weight="bold"
+       id="text68">Rhizobiaceae</text>
+    <text
+       font-size="18px"
+       x="392.17346"
+       y="226.74084"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Micrococcaceae"
+       font-weight="bold"
+       id="text69">Micrococcaceae</text>
+    <text
+       font-size="18px"
+       x="605.96033"
+       y="131.78415"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Pseudomonas_E_647464"
+       font-weight="bold"
+       id="text70">Pseudomonas_E_647464</text>
+    <text
+       font-size="18px"
+       x="948.78052"
+       y="192.39163"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Stutzerimonas_648792"
+       font-weight="bold"
+       id="text71">Stutzerimonas_648792</text>
+    <text
+       font-size="18px"
+       x="-845.99225"
+       y="378.73404"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Fusobacterium_C"
+       font-weight="bold"
+       id="text72">Fusobacterium_C</text>
+    <text
+       font-size="18px"
+       x="-1009.8595"
+       y="475.8938"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Sphingomonas_L_486704"
+       font-weight="bold"
+       id="text73">Sphingomonas_L_486704</text>
+    <text
+       font-size="18px"
+       x="-523.39496"
+       y="364.80374"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Snodgrassella"
+       font-weight="bold"
+       id="text74">Snodgrassella</text>
+    <text
+       font-size="18px"
+       x="-715.10736"
+       y="-105.47024"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Campylobacter_A_477346"
+       font-weight="bold"
+       id="text75">Campylobacter_A_477346</text>
+    <text
+       font-size="18px"
+       x="-610.09747"
+       y="3.2335072"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Faecalibacterium"
+       font-weight="bold"
+       id="text76">Faecalibacterium</text>
+    <text
+       font-size="18px"
+       x="-773.10333"
+       y="200.21738"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Leptotrichia_A_993758"
+       font-weight="bold"
+       id="text77">Leptotrichia_A_993758</text>
+    <text
+       font-size="18px"
+       x="-954.86646"
+       y="92.709213"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Limosilactobacillus"
+       font-weight="bold"
+       id="text78">Limosilactobacillus</text>
+    <text
+       font-size="18px"
+       x="-521.21655"
+       y="-277.72256"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Alloprevotella"
+       font-weight="bold"
+       id="text79">Alloprevotella</text>
+    <text
+       font-size="18px"
+       x="-448.84805"
+       y="-179.93671"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Faecalibaculum"
+       font-weight="bold"
+       id="text80">Faecalibaculum</text>
+    <text
+       font-size="18px"
+       x="429.65698"
+       y="440.15036"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Cetobacterium_A"
+       font-weight="bold"
+       id="text81">Cetobacterium_A</text>
+    <text
+       font-size="18px"
+       x="-73.094696"
+       y="380.64917"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Weissella"
+       font-weight="bold"
+       id="text82">Weissella</text>
+    <text
+       font-size="18px"
+       x="402.31805"
+       y="-157.33353"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Burkholderiaceae_A_595421"
+       font-weight="bold"
+       id="text83">Burkholderiaceae_A_595421</text>
+    <text
+       font-size="18px"
+       x="395.58252"
+       y="-308.72043"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Nanosynbacter"
+       font-weight="bold"
+       id="text84">Nanosynbacter</text>
+    <text
+       font-size="18px"
+       x="150.04681"
+       y="-45.829948"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Brevundimonas"
+       font-weight="bold"
+       id="text85">Brevundimonas</text>
+    <text
+       font-size="18px"
+       x="-295.03247"
+       y="254.19095"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Anaeroglobus_38550"
+       font-weight="bold"
+       id="text86">Anaeroglobus_38550</text>
+    <text
+       font-size="18px"
+       x="-250.5043"
+       y="-317.21106"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Leptotrichia_A_993641"
+       font-weight="bold"
+       id="text87">Leptotrichia_A_993641</text>
+    <text
+       font-size="18px"
+       x="-190.08791"
+       y="-424.0686"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_VBCG01"
+       font-weight="bold"
+       id="text88">VBCG01</text>
+    <text
+       font-size="18px"
+       x="-319.44934"
+       y="0.44634247"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Akkermansia"
+       font-weight="bold"
+       id="text89">Akkermansia</text>
+    <text
+       font-size="18px"
+       x="-247.94777"
+       y="-100.2391"
+       fill-opacity="1"
+       fill="#000000"
+       font-family="Dialog"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;font-family:Dialog;-inkscape-font-specification:'Dialog, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle"
+       class="id_Oribacterium"
+       font-weight="bold"
+       id="text90">Oribacterium</text>
+  </g>
+</svg>

@@ -1,0 +1,1239 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="723.11133pt"
+   height="352.83322pt"
+   viewBox="0 0 723.11133 352.83322"
+   version="1.1"
+   id="svg172"
+   sodipodi:docname="shannon_diversity_by_sex.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs172">
+    <clipPath
+       id="cpMzU1LjA4fDY0Mi41MnwzOS40MnwzMjkuMTI=">
+      <rect
+         x="355.07999"
+         y="39.419998"
+         width="287.44"
+         height="289.70001"
+         id="rect78" />
+    </clipPath>
+    <clipPath
+       id="cpMzU1LjA4fDY0Mi41MnwyMi43N3wzOS40Mg==">
+      <rect
+         x="355.07999"
+         y="22.77"
+         width="287.44"
+         height="16.65"
+         id="rect153-3" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview172"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="pt"
+     inkscape:zoom="1.1"
+     inkscape:cx="538.18182"
+     inkscape:cy="261.36364"
+     inkscape:window-width="1854"
+     inkscape:window-height="1011"
+     inkscape:window-x="66"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g171" />
+  <g
+     class="svglite"
+     id="g172"
+     transform="translate(72.060314,2.1421536)">
+    <defs
+       id="defs1">
+      <style
+         type="text/css"
+         id="style1"><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+    </defs>
+    <defs
+       id="defs2">
+      <clipPath
+         id="cpMC4wMHw2NDguMDB8MC4wMHwzNjAuMDA=">
+        <rect
+           x="0"
+           y="0"
+           width="648"
+           height="360"
+           id="rect2" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMC4wMHw2NDguMDB8MC4wMHwzNjAuMDA=)"
+       id="g3"
+       transform="matrix(1.1211734,0,0,0.98009232,-75.469405,-2.1421536)">
+      <rect
+         x="0"
+         y="0"
+         width="648"
+         height="360"
+         style="fill:#ffffff;stroke:none;stroke-width:1.07"
+         id="rect3" />
+      <text
+         transform="matrix(0,-1.020312,0.89612759,0,21.929081,186.02433)"
+         text-anchor="middle"
+         style="font-size:11px;font-family:'Liberation Sans';white-space:pre"
+         textLength="121.12"
+         lengthAdjust="spacingAndGlyphs"
+         id="text166">Chao1 richness estimate</text>
+    </g>
+    <text
+       x="350.14999"
+       y="274.42001"
+       text-anchor="end"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.8px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre;fill:#4d4d4d"
+       textLength="14.67"
+       lengthAdjust="spacingAndGlyphs"
+       id="text158-0"
+       transform="translate(-366.56486,-0.50547)">100</text>
+    <text
+       x="350.14999"
+       y="191.91"
+       text-anchor="end"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.8px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre;fill:#4d4d4d"
+       textLength="14.67"
+       lengthAdjust="spacingAndGlyphs"
+       id="text159-9"
+       transform="translate(-366.56486,-0.50547)">200</text>
+    <text
+       x="350.14999"
+       y="109.4"
+       text-anchor="end"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.8px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;white-space:pre;fill:#4d4d4d"
+       textLength="14.67"
+       lengthAdjust="spacingAndGlyphs"
+       id="text160-1"
+       transform="translate(-366.56486,-0.50547)">300</text>
+    <text
+       x="424.57999"
+       y="340.10001"
+       text-anchor="middle"
+       style="font-size:8.80000019px;font-family:'Liberation Sans';white-space:pre;fill:#4d4d4d;-inkscape-font-specification:'Liberation Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       textLength="26.389999"
+       lengthAdjust="spacingAndGlyphs"
+       id="text158-2"
+       transform="translate(-357.50948,1.52656)">female</text>
+    <text
+       x="560.78998"
+       y="340.10001"
+       text-anchor="middle"
+       style="font-size:8.80000019px;font-family:'Liberation Sans';white-space:pre;fill:#4d4d4d;-inkscape-font-specification:'Liberation Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       textLength="19.059999"
+       lengthAdjust="spacingAndGlyphs"
+       id="text159-6"
+       transform="translate(-363.50948,1.52656)">male</text>
+    <text
+       x="342.54001"
+       y="14.55"
+       text-anchor="middle"
+       style="font-weight:bold;font-size:13.2px;font-family:'Liberation Sans';white-space:pre"
+       textLength="142.88"
+       lengthAdjust="spacingAndGlyphs"
+       id="text167"
+       transform="translate(-206.3907)">Chao1 richness by sex</text>
+    <g
+       clip-path="url(#cpMzU1LjA4fDY0Mi41MnwzOS40MnwzMjkuMTI=)"
+       id="g150"
+       transform="translate(-366.98518,-0.1644282)">
+      <polyline
+         points="355.08,271.39 642.52,271.39 "
+         style="fill:none;stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10"
+         id="polyline78" />
+      <polyline
+         points="355.08,188.88 642.52,188.88 "
+         style="fill:none;stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10"
+         id="polyline79-6" />
+      <polyline
+         points="355.08,106.38 642.52,106.38 "
+         style="fill:none;stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10"
+         id="polyline80-1" />
+      <polyline
+         points="433.48,329.12 433.48,39.42 "
+         style="fill:none;stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10"
+         id="polyline81-2" />
+      <polyline
+         points="564.13,329.12 564.13,39.42 "
+         style="fill:none;stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10"
+         id="polyline82-9" />
+      <line
+         x1="433.48001"
+         y1="267.73999"
+         x2="433.48001"
+         y2="222.71001"
+         style="fill:none;stroke:#333333;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10"
+         id="line82" />
+      <line
+         x1="433.48001"
+         y1="300.47"
+         x2="433.48001"
+         y2="315.94"
+         style="fill:none;stroke:#333333;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10"
+         id="line83" />
+      <polygon
+         points="394.28,300.47 472.67,300.47 472.67,267.74 394.28,267.74 "
+         style="fill:#440154;fill-opacity:0.7;stroke:#333333;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10"
+         id="polygon83" />
+      <line
+         x1="394.28"
+         y1="283.82999"
+         x2="472.67001"
+         y2="283.82999"
+         style="fill:none;stroke:#333333;stroke-width:2.13;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10"
+         id="line84-3" />
+      <line
+         x1="564.13"
+         y1="264.75"
+         x2="564.13"
+         y2="238.16"
+         style="fill:none;stroke:#333333;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10"
+         id="line85-1" />
+      <line
+         x1="564.13"
+         y1="303.76999"
+         x2="564.13"
+         y2="315.94"
+         style="fill:none;stroke:#333333;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:10"
+         id="line86-9" />
+      <polygon
+         points="524.93,303.77 603.32,303.77 603.32,264.75 524.93,264.75 "
+         style="fill:#fde725;fill-opacity:0.7;stroke:#333333;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10"
+         id="polygon86" />
+      <line
+         x1="524.92999"
+         y1="288.10001"
+         x2="603.32001"
+         y2="288.10001"
+         style="fill:none;stroke:#333333;stroke-width:2.13;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10"
+         id="line87-4" />
+      <circle
+         cx="547.39001"
+         cy="308.35999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle87" />
+      <circle
+         cx="565.70001"
+         cy="260.87"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle88" />
+      <circle
+         cx="563.32001"
+         cy="315.12"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle89-7" />
+      <circle
+         cx="431.95999"
+         cy="269.54001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle90-8" />
+      <circle
+         cx="562.59003"
+         cy="129.3"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle91-4" />
+      <circle
+         cx="553.28998"
+         cy="52.59"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle92-5" />
+      <circle
+         cx="563.60999"
+         cy="311.82999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle93-0" />
+      <circle
+         cx="432.23001"
+         cy="315.10999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle94-3" />
+      <circle
+         cx="547.17999"
+         cy="280.87"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle95-6" />
+      <circle
+         cx="562.47998"
+         cy="290.45999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle96-1" />
+      <circle
+         cx="421.17999"
+         cy="301.10999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle97-0" />
+      <circle
+         cx="546.78003"
+         cy="112.67"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle98-6" />
+      <circle
+         cx="581.88"
+         cy="265.26999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle99-3" />
+      <circle
+         cx="415.19"
+         cy="278.70999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle100-2" />
+      <circle
+         cx="563.5"
+         cy="286.23001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle101-0" />
+      <circle
+         cx="426.76001"
+         cy="292.42999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle102-6" />
+      <circle
+         cx="569.44"
+         cy="174.45"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle103-1" />
+      <circle
+         cx="557.5"
+         cy="283.60999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle104-5" />
+      <circle
+         cx="422.38"
+         cy="308.53"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle105-5" />
+      <circle
+         cx="446.07001"
+         cy="160.38"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle106-4" />
+      <circle
+         cx="572.04999"
+         cy="251.95"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle107-7" />
+      <circle
+         cx="555.56"
+         cy="305.01001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle108-6" />
+      <circle
+         cx="419.48999"
+         cy="299.17001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle109-5" />
+      <circle
+         cx="430.94"
+         cy="300.26001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle110-6" />
+      <circle
+         cx="428.97"
+         cy="280.89001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle111-9" />
+      <circle
+         cx="440.13"
+         cy="305.07001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle112-3" />
+      <circle
+         cx="583.14001"
+         cy="148.05"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle113-7" />
+      <circle
+         cx="560.39001"
+         cy="266.44"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle114-4" />
+      <circle
+         cx="438.14999"
+         cy="253.53"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle115-5" />
+      <circle
+         cx="566.03003"
+         cy="305.22"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle116-2" />
+      <circle
+         cx="423.59"
+         cy="272.88"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle117-5" />
+      <circle
+         cx="554.60999"
+         cy="292.84"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle118-4" />
+      <circle
+         cx="429.60999"
+         cy="203.36"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle119-7" />
+      <circle
+         cx="436.17001"
+         cy="242.00999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle120-4" />
+      <circle
+         cx="431.19"
+         cy="277.70999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle121-4" />
+      <circle
+         cx="426.14001"
+         cy="259.35001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle122-3" />
+      <circle
+         cx="436.85999"
+         cy="295.29999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle123-0" />
+      <circle
+         cx="555.09003"
+         cy="275.51001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle124-7" />
+      <circle
+         cx="552.64001"
+         cy="291.04001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle125-8" />
+      <circle
+         cx="437.63"
+         cy="296.35999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle126-6" />
+      <circle
+         cx="425.06"
+         cy="273.38"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle127-8" />
+      <circle
+         cx="420.73999"
+         cy="294.48999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle128-8" />
+      <circle
+         cx="566.19"
+         cy="290.38"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle129-4" />
+      <circle
+         cx="558.04999"
+         cy="307.89999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle130-3" />
+      <circle
+         cx="552.15002"
+         cy="315.92999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle131-1" />
+      <circle
+         cx="581.15002"
+         cy="304.38"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle132-4" />
+      <circle
+         cx="577.90002"
+         cy="289.95999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle133-9" />
+      <circle
+         cx="581.37"
+         cy="298.19"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle134-2" />
+      <circle
+         cx="432.67001"
+         cy="315.95001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle135-0" />
+      <circle
+         cx="567.96997"
+         cy="302.35001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle136-6" />
+      <circle
+         cx="425.59"
+         cy="286.79001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle137-8" />
+      <circle
+         cx="571.65002"
+         cy="303.57999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle138-9" />
+      <circle
+         cx="580.91998"
+         cy="278.82001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle139-2" />
+      <circle
+         cx="580.04999"
+         cy="311.53"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle140-6" />
+      <circle
+         cx="447.28"
+         cy="308.23999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle141-6" />
+      <circle
+         cx="425.17001"
+         cy="309.35001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle142-4" />
+      <circle
+         cx="547.57001"
+         cy="292.84"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle143-9" />
+      <circle
+         cx="556.06"
+         cy="280.66"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle144-5" />
+      <circle
+         cx="555.84998"
+         cy="238.17"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle145-0" />
+      <circle
+         cx="444.25"
+         cy="262.29999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle146-4" />
+      <circle
+         cx="559.12"
+         cy="277.89001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle147-8" />
+      <circle
+         cx="434.31"
+         cy="222.72"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle148-7" />
+      <circle
+         cx="562.12"
+         cy="263.22"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle149-1" />
+      <circle
+         cx="436.5"
+         cy="275.44"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-opacity:0.65"
+         id="circle150-7" />
+    </g>
+    <g
+       clip-path="url(#cpMzU1LjA4fDY0Mi41MnwyMi43N3wzOS40Mg==)"
+       id="g154"
+       transform="translate(-366.98518,-1.2597658)">
+      <text
+         x="498.79999"
+         y="34.119999"
+         text-anchor="middle"
+         style="font-size:8.8px;font-family:'Liberation Sans';white-space:pre;fill:#1a1a1a"
+         textLength="115.38"
+         lengthAdjust="spacingAndGlyphs"
+         id="text153">Chao1 richness - Genus level</text>
+    </g>
+    <defs
+       id="defs4">
+      <clipPath
+         id="cpMjcuODl8MzI3LjU1fDM5LjQyfDMyOS4xMg==">
+        <rect
+           x="27.889999"
+           y="39.419998"
+           width="299.66"
+           height="289.70001"
+           id="rect4" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMC4wMHw2NDguMDB8MC4wMHwzNjAuMDA=)"
+       id="g79" />
+    <defs
+       id="defs79">
+      <clipPath
+         id="cpMzQyLjg2fDY0Mi41MnwzOS40MnwzMjkuMTI=">
+        <rect
+           x="342.85999"
+           y="39.419998"
+           width="299.66"
+           height="289.70001"
+           id="rect79" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMzQyLjg2fDY0Mi41MnwzOS40MnwzMjkuMTI=)"
+       id="g152">
+      <polyline
+         points="342.86,278.95 642.52,278.95 "
+         style="stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline79" />
+      <polyline
+         points="342.86,208.19 642.52,208.19 "
+         style="stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline80" />
+      <polyline
+         points="342.86,137.43 642.52,137.43 "
+         style="stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline81" />
+      <polyline
+         points="342.86,66.67 642.52,66.67 "
+         style="stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline82" />
+      <polyline
+         points="424.58,329.12 424.58,39.42 "
+         style="stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline83" />
+      <polyline
+         points="560.79,329.12 560.79,39.42 "
+         style="stroke:#ebebeb;stroke-width:1.07;stroke-linecap:butt"
+         id="polyline84" />
+      <line
+         x1="424.57999"
+         y1="164.24001"
+         x2="424.57999"
+         y2="54.450001"
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="line84" />
+      <line
+         x1="424.57999"
+         y1="268.78"
+         x2="424.57999"
+         y2="293.47"
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="line85" />
+      <polygon
+         points="383.72,164.24 383.72,268.78 465.45,268.78 465.45,164.24 "
+         style="fill:#440154;fill-opacity:0.7;stroke:#333333;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon85" />
+      <line
+         x1="383.72"
+         y1="186.46001"
+         x2="465.45001"
+         y2="186.46001"
+         style="stroke:#333333;stroke-width:2.13;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line86" />
+      <line
+         x1="560.78998"
+         y1="167.95"
+         x2="560.78998"
+         y2="52.59"
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="line87" />
+      <line
+         x1="560.78998"
+         y1="255.74001"
+         x2="560.78998"
+         y2="315.95001"
+         style="stroke:#333333;stroke-width:1.07;stroke-linecap:butt"
+         id="line88" />
+      <polygon
+         points="519.93,167.95 519.93,255.74 601.66,255.74 601.66,167.95 "
+         style="fill:#fde725;fill-opacity:0.7;stroke:#333333;stroke-width:1.07;stroke-linecap:butt;stroke-linejoin:miter"
+         id="polygon88" />
+      <line
+         x1="519.92999"
+         y1="219.19"
+         x2="601.65997"
+         y2="219.19"
+         style="stroke:#333333;stroke-width:2.13;stroke-linecap:butt;stroke-linejoin:miter"
+         id="line89" />
+      <circle
+         cx="576.54999"
+         cy="296.78"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle89" />
+      <circle
+         cx="577.62"
+         cy="131.47"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle90" />
+      <circle
+         cx="540.84003"
+         cy="274.92001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle91" />
+      <circle
+         cx="444.14999"
+         cy="169.39999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle92" />
+      <circle
+         cx="578.85999"
+         cy="87.169998"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle93" />
+      <circle
+         cx="559.88"
+         cy="52.59"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle94" />
+      <circle
+         cx="575.27002"
+         cy="254.19"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle95" />
+      <circle
+         cx="429.62"
+         cy="293.47"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle96" />
+      <circle
+         cx="568.56"
+         cy="211.92999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle97" />
+      <circle
+         cx="555.96997"
+         cy="157.75"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle98" />
+      <circle
+         cx="424.97"
+         cy="269.57001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle99" />
+      <circle
+         cx="572.62"
+         cy="58.990002"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle100" />
+      <circle
+         cx="554.81"
+         cy="180"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle101" />
+      <circle
+         cx="418.47"
+         cy="163.86"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle102" />
+      <circle
+         cx="575.84998"
+         cy="204.25"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle103" />
+      <circle
+         cx="438.95001"
+         cy="273.56"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle104" />
+      <circle
+         cx="560.60999"
+         cy="86.160004"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle105" />
+      <circle
+         cx="548.34003"
+         cy="180.57001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle106" />
+      <circle
+         cx="409.42001"
+         cy="270.35001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle107" />
+      <circle
+         cx="411.12"
+         cy="54.450001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle108" />
+      <circle
+         cx="565.92999"
+         cy="260.38"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle109" />
+      <circle
+         cx="540.62"
+         cy="285.12"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle110" />
+      <circle
+         cx="442.92001"
+         cy="262.87"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle111" />
+      <circle
+         cx="405.47"
+         cy="200.03"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle112" />
+      <circle
+         cx="432.10001"
+         cy="164.37"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle113" />
+      <circle
+         cx="436.63"
+         cy="270.06"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle114" />
+      <circle
+         cx="572.98999"
+         cy="64.550003"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle115" />
+      <circle
+         cx="562.63"
+         cy="168.57001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle116" />
+      <circle
+         cx="427.44"
+         cy="112.69"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle117" />
+      <circle
+         cx="575.09003"
+         cy="222.44"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle118" />
+      <circle
+         cx="421.37"
+         cy="191.06"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle119" />
+      <circle
+         cx="570.96997"
+         cy="218.83"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle120" />
+      <circle
+         cx="410.20999"
+         cy="127.4"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle121" />
+      <circle
+         cx="407.04999"
+         cy="179.45"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle122" />
+      <circle
+         cx="424.57999"
+         cy="179.07001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle123" />
+      <circle
+         cx="413.51999"
+         cy="167.46001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle124" />
+      <circle
+         cx="432.81"
+         cy="241.2"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle125" />
+      <circle
+         cx="545.16998"
+         cy="222.99001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle126" />
+      <circle
+         cx="544"
+         cy="252.24001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle127" />
+      <circle
+         cx="425.59"
+         cy="233.48"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle128" />
+      <circle
+         cx="424.51999"
+         cy="126.93"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle129" />
+      <circle
+         cx="424.12"
+         cy="181.86"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle130" />
+      <circle
+         cx="546.96997"
+         cy="219.55"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle131" />
+      <circle
+         cx="574.37"
+         cy="253.09"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle132" />
+      <circle
+         cx="576.13"
+         cy="272.32999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle133" />
+      <circle
+         cx="553.22998"
+         cy="166.07001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle134" />
+      <circle
+         cx="554.57001"
+         cy="227.75999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle135" />
+      <circle
+         cx="546.63"
+         cy="277.63"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle136" />
+      <circle
+         cx="432.67999"
+         cy="283.66"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle137" />
+      <circle
+         cx="562.32001"
+         cy="315.95001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle138" />
+      <circle
+         cx="443.44"
+         cy="288.37"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle139" />
+      <circle
+         cx="559.56"
+         cy="261.13"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle140" />
+      <circle
+         cx="563.07001"
+         cy="213.11"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle141" />
+      <circle
+         cx="553.58002"
+         cy="278.64999"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle142" />
+      <circle
+         cx="438.85001"
+         cy="245.05"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle143" />
+      <circle
+         cx="405.85001"
+         cy="268.51001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle144" />
+      <circle
+         cx="564.67999"
+         cy="238.10001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle145" />
+      <circle
+         cx="578.77002"
+         cy="182.24001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle146" />
+      <circle
+         cx="554.07001"
+         cy="115.6"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle147" />
+      <circle
+         cx="408.01001"
+         cy="144.33"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle148" />
+      <circle
+         cx="556.27002"
+         cy="193.83"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle149" />
+      <circle
+         cx="424.17001"
+         cy="105.45"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle150" />
+      <circle
+         cx="547.23999"
+         cy="252.24001"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle151" />
+      <circle
+         cx="412.22"
+         cy="167.23"
+         r="2.49"
+         style="fill:#000000;fill-opacity:0.65;stroke:#000000;stroke-width:0.71;stroke-opacity:0.65"
+         id="circle152" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw2NDguMDB8MC4wMHwzNjAuMDA=)"
+       id="g153" />
+    <defs
+       id="defs153">
+      <clipPath
+         id="cpMjcuODl8MzI3LjU1fDIyLjc3fDM5LjQy">
+        <rect
+           x="27.889999"
+           y="22.77"
+           width="299.66"
+           height="16.65"
+           id="rect153" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMC4wMHw2NDguMDB8MC4wMHwzNjAuMDA=)"
+       id="g155" />
+    <defs
+       id="defs155">
+      <clipPath
+         id="cpMzQyLjg2fDY0Mi41MnwyMi43N3wzOS40Mg==">
+        <rect
+           x="342.85999"
+           y="22.77"
+           width="299.66"
+           height="16.65"
+           id="rect155" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMzQyLjg2fDY0Mi41MnwyMi43N3wzOS40Mg==)"
+       id="g156"
+       transform="translate(0,-3)">
+      <text
+         x="492.69"
+         y="34.119999"
+         text-anchor="middle"
+         style="font-size:8.8px;font-family:'Liberation Sans';fill:#1a1a1a"
+         textLength="122.22"
+         lengthAdjust="spacingAndGlyphs"
+         id="text155">Shannon diversity - Genus level</text>
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw2NDguMDB8MC4wMHwzNjAuMDA=)"
+       id="g171">
+      <text
+         x="424.57999"
+         y="340.10001"
+         text-anchor="middle"
+         style="font-size:8.80000019px;font-family:'Liberation Sans';fill:#4d4d4d;-inkscape-font-specification:'Liberation Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         textLength="26.389999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text158"
+         transform="translate(0,1.52656)">female</text>
+      <text
+         x="560.78998"
+         y="340.10001"
+         text-anchor="middle"
+         style="font-size:8.80000019px;font-family:'Liberation Sans';fill:#4d4d4d;-inkscape-font-specification:'Liberation Sans, Bold';font-weight:bold;font-style:normal;font-stretch:normal;font-variant:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+         textLength="19.059999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text159"
+         transform="translate(0,1.52656)">male</text>
+      <text
+         x="337.92999"
+         y="281.98001"
+         text-anchor="end"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.8px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#4d4d4d"
+         textLength="4.8899999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text160">1</text>
+      <text
+         x="337.92999"
+         y="211.21001"
+         text-anchor="end"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.8px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#4d4d4d"
+         textLength="4.8899999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text161">2</text>
+      <text
+         x="337.92999"
+         y="140.45"
+         text-anchor="end"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.8px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#4d4d4d"
+         textLength="4.8899999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text162">3</text>
+      <text
+         x="337.92999"
+         y="69.690002"
+         text-anchor="end"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:8.8px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#4d4d4d"
+         textLength="4.8899999"
+         lengthAdjust="spacingAndGlyphs"
+         id="text163">4</text>
+      <text
+         transform="rotate(-90,248.1924,-67.8576)"
+         text-anchor="middle"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-anchor:middle;white-space:pre"
+         textLength="73.470001"
+         lengthAdjust="spacingAndGlyphs"
+         id="text170">Shannon index</text>
+      <text
+         x="335.20999"
+         y="14.55"
+         text-anchor="middle"
+         style="font-weight:bold;font-size:13.2px;font-family:'Liberation Sans'"
+         textLength="158.98"
+         lengthAdjust="spacingAndGlyphs"
+         id="text171"
+         transform="translate(156)">Shannon diversity by sex</text>
+    </g>
+  </g>
+</svg>

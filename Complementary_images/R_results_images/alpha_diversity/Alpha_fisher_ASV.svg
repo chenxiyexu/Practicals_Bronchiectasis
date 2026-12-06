@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='504.00pt' height='432.00pt' viewBox='0 0 504.00 432.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1MDQuMDB8MC4wMHw0MzIuMDA='>
+    <rect x='0.00' y='0.00' width='504.00' height='432.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1MDQuMDB8MC4wMHw0MzIuMDA=)'>
+<rect x='0.000000000000064' y='0.000000000000057' width='504.00' height='432.00' style='stroke-width: 1.36; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpNDcuOTJ8NDk3LjAzfDI5LjAwfDQwOC43Mw=='>
+    <rect x='47.92' y='29.00' width='449.10' height='379.73' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpNDcuOTJ8NDk3LjAzfDI5LjAwfDQwOC43Mw==)'>
+<polyline points='47.92,316.80 497.03,316.80 ' style='stroke-width: 1.36; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='47.92,221.01 497.03,221.01 ' style='stroke-width: 1.36; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='47.92,125.23 497.03,125.23 ' style='stroke-width: 1.36; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='47.92,29.44 497.03,29.44 ' style='stroke-width: 1.36; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='272.47,408.73 272.47,29.00 ' style='stroke-width: 1.36; stroke: #EBEBEB; stroke-linecap: butt;' />
+<circle cx='272.47' cy='199.09' r='2.39' style='stroke-width: 0.71; stroke: #333333; stroke-opacity: 0.75; fill: #333333; fill-opacity: 0.75;' />
+<circle cx='272.47' cy='149.50' r='2.39' style='stroke-width: 0.71; stroke: #333333; stroke-opacity: 0.75; fill: #333333; fill-opacity: 0.75;' />
+<circle cx='272.47' cy='46.26' r='2.39' style='stroke-width: 0.71; stroke: #333333; stroke-opacity: 0.75; fill: #333333; fill-opacity: 0.75;' />
+<circle cx='272.47' cy='214.02' r='2.39' style='stroke-width: 0.71; stroke: #333333; stroke-opacity: 0.75; fill: #333333; fill-opacity: 0.75;' />
+<circle cx='272.47' cy='212.22' r='2.39' style='stroke-width: 0.71; stroke: #333333; stroke-opacity: 0.75; fill: #333333; fill-opacity: 0.75;' />
+<line x1='272.47' y1='312.16' x2='272.47' y2='243.95' style='stroke-width: 1.36; stroke: #333333; stroke-linecap: butt;' />
+<line x1='272.47' y1='369.17' x2='272.47' y2='391.38' style='stroke-width: 1.36; stroke: #333333; stroke-linecap: butt;' />
+<polygon points='206.98,312.16 206.98,369.17 337.97,369.17 337.97,312.16 206.98,312.16 ' style='stroke-width: 1.36; stroke: #333333; stroke-linecap: butt; stroke-linejoin: miter; fill: #E96500; fill-opacity: 0.75;' />
+<line x1='206.98' y1='349.36' x2='337.97' y2='349.36' style='stroke-width: 2.72; stroke: #333333; stroke-linecap: butt; stroke-linejoin: miter;' />
+<circle cx='290.78' cy='391.47' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='254.26' cy='324.96' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='287.23' cy='347.81' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='270.64' cy='323.17' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='244.20' cy='199.11' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='276.94' cy='149.44' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='272.38' cy='332.23' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='281.10' cy='375.72' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='272.68' cy='312.47' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='257.64' cy='348.75' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='278.83' cy='363.77' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='266.95' cy='46.32' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='266.80' cy='329.92' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='271.44' cy='343.88' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='259.36' cy='344.46' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='274.80' cy='364.43' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='261.13' cy='213.96' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='253.30' cy='300.19' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='266.61' cy='369.66' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='276.99' cy='212.21' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='301.03' cy='337.33' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='262.11' cy='369.48' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='301.96' cy='357.82' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='285.35' cy='368.80' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='286.09' cy='348.03' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='250.27' cy='349.79' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='280.11' cy='243.92' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='292.78' cy='333.14' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='292.09' cy='263.94' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='251.69' cy='385.34' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='250.43' cy='328.69' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='265.09' cy='343.17' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='293.25' cy='281.27' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='283.57' cy='304.72' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='259.69' cy='317.37' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='257.85' cy='318.87' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='282.07' cy='364.65' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='294.69' cy='359.76' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='286.22' cy='353.01' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='250.16' cy='373.28' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='256.18' cy='311.19' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='257.81' cy='365.98' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='299.76' cy='376.47' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='260.72' cy='377.32' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='290.63' cy='383.89' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='259.49' cy='361.32' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='261.46' cy='374.41' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='253.01' cy='350.32' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='269.21' cy='386.64' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='267.35' cy='383.43' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='285.71' cy='362.46' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='244.31' cy='376.47' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='246.35' cy='351.95' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='280.95' cy='385.28' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='248.88' cy='384.23' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='259.12' cy='385.79' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='301.78' cy='351.04' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='283.40' cy='293.25' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='299.70' cy='259.77' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='302.10' cy='304.55' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='246.04' cy='349.84' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='250.44' cy='303.43' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='285.65' cy='369.00' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+<circle cx='255.71' cy='311.19' r='2.58' style='stroke-width: 0.90; stroke: #000000; stroke-opacity: 0.65; fill: #000000; fill-opacity: 0.65;' />
+</g>
+<g clip-path='url(#cpMC4wMHw1MDQuMDB8MC4wMHw0MzIuMDA=)'>
+<text x='41.65' y='320.65' text-anchor='end' style='font-size: 11.20px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='12.44px' lengthAdjust='spacingAndGlyphs'>50</text>
+<text x='41.65' y='224.86' text-anchor='end' style='font-size: 11.20px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='18.66px' lengthAdjust='spacingAndGlyphs'>100</text>
+<text x='41.65' y='129.08' text-anchor='end' style='font-size: 11.20px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='18.66px' lengthAdjust='spacingAndGlyphs'>150</text>
+<text x='41.65' y='33.29' text-anchor='end' style='font-size: 11.20px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='18.66px' lengthAdjust='spacingAndGlyphs'>200</text>
+<text transform='translate(16.60,218.87) rotate(-90)' text-anchor='middle' style='font-size: 14.00px; font-family: "Liberation Sans";' textLength='86.67px' lengthAdjust='spacingAndGlyphs'>Fisher's alpha</text>
+<text x='272.47' y='18.54' text-anchor='middle' style='font-size: 16.80px; font-weight: bold; font-family: "Liberation Sans";' textLength='210.97px' lengthAdjust='spacingAndGlyphs'>Fisher's Alpha - ASV Level</text>
+</g>
+</g>
+</svg>
